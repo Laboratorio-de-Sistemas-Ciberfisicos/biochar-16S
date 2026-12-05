@@ -3,7 +3,7 @@
 Reproducible R pipeline for 16S rRNA gene (V3–V4) amplicon analysis of anaerobic digestion
 communities under two temperature regimes and five biochar doses (DADA2 + SILVA 138.2).
 
-[![DOI](https://zenodo.org/badge/DOI/[TO CONFIRM].svg)](https://doi.org/[TO CONFIRM])
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24877872.svg)](https://doi.org/10.5281/zenodo.24877872)
 
 > **Status of this version (v1.0.0):** code, configuration and sample metadata only.
 > Processed data, derived tables and figures will be released in a later version.
@@ -63,7 +63,7 @@ Abundances are relative (compositional). Sample-to-library correspondence was tr
 index sequences were verified against BCL Convert.
 
 ## 6. How to cite
-Cortés O., Rivera A., Chairez I., García-García C.E., Buentello-Montoya D.A., Coronado-Apodaca K.G. (2026). *biochar-16S* (v1.0.0) [Software]. Zenodo. https://doi.org/[TO CONFIRM]
+Cortés O., Rivera A., Chairez I., García-García C.E., Buentello-Montoya D.A., Coronado-Apodaca K.G. (2026). *biochar-16S* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24877873
 
 ## 7. License
 MIT (see `LICENSE`).
