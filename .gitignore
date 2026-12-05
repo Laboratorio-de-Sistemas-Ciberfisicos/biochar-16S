@@ -1,0 +1,34 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+
+# Raw sequencing data (deposited in SRA; never in this repo)
+*.fastq
+*.fastq.gz
+*.fq.gz
+
+# Heavy intermediates and sessions
+data/intermediate/
+*.rds
+*.RData
+
+# Reference databases (download instructions in README)
+*.fa
+*.fa.gz
+
+# Office and OS temporary files
+*.xlsx
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+
+# Results withheld until the article is published (released in a later version)
+data/processed/
+figures/
+validation/*.txt
+validation/*.csv

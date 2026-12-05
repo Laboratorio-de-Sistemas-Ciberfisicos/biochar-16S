@@ -1,0 +1,22 @@
+{
+  "title": "biochar-16S: reproducible 16S rRNA (V3-V4) amplicon pipeline (DADA2 + SILVA 138.2) for biochar-amended anaerobic digestion",
+  "upload_type": "software",
+  "description": "R pipeline from raw paired-end FASTQ to ASV tables, taxonomy, diversity statistics and figures, with automatic validation logs. This version contains code, configuration and sample metadata only; processed data and figures will be released in a later version.",
+  "creators": [
+    { "name": "Cortés, Omar",
+      "affiliation": "Tecnológico de Monterrey, School of Engineering and Sciences, Guadalajara, Mexico" },
+    { "name": "Rivera, Andrés",
+      "affiliation": "Tecnológico de Monterrey, Institute of Artificial Intelligence for Manufacturing and Logistics, Guadalajara, Mexico" },
+    { "name": "Chairez, Isaac",
+      "affiliation": "Tecnológico de Monterrey, Institute of Artificial Intelligence for Manufacturing and Logistics, Guadalajara, Mexico" },
+    { "name": "García-García, Christian E.",
+      "affiliation": "Tecnológico de Monterrey, School of Engineering and Sciences, Guadalajara, Mexico" },
+    { "name": "Buentello-Montoya, David Antonio",
+      "affiliation": "Tecnológico de Monterrey, School of Engineering and Sciences, Guadalajara, Mexico" },
+    { "name": "Coronado-Apodaca, Karina G.",
+      "affiliation": "Tecnológico de Monterrey, School of Engineering and Sciences, Guadalajara, Mexico" }
+  ],
+  "license": "mit",
+  "keywords": ["16S rRNA", "amplicon sequencing", "DADA2", "SILVA", "anaerobic digestion", "biochar", "reproducibility"],
+  "access_right": "open"
+}
